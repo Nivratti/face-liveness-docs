@@ -1,54 +1,85 @@
-site_name: Liveness
-site_description: Liveness(Face anti spoofing)
-site_author: Nivratti Boyane
-
+site_name: Face Liveness
+site_description: Install Face Liveness and verify a selfie with REST API 3.0.
+copyright: Face Liveness · Self-hosted REST API 3.0
+strict: true
 theme:
   name: material
+  variant: modern
+  logo: assets/images/logo.svg
+  favicon: assets/images/logo.svg
+  font: false
   palette:
-    scheme: preference
-    primary: teal
-    accent: amber
-  highlightjs: true
-
-nav:
-- index.md
-- Installation:
-  - centos:
-    - installation/centos/opencv.md
-    - installation/centos/phpcpp.md
-  - ubuntu:
-    - installation/ubuntu/opencv.md
-    - installation/ubuntu/phpcpp.md
-- download-models.md
-- build_liveness.md
-- serve_liveness.md
-- generating-shared-library.md
-- using-shared-library.md
-- test-liveness.md
-- how-to-update.md
-
-markdown_extensions:
-- toc:
-    permalink: true
-- markdown.extensions.codehilite:
-    guess_lang: false
-- admonition
-- codehilite
-- extra
-- pymdownx.superfences:
-    custom_fences:
-    - name: mermaid
-      class: mermaid
-      format: !!python/name:pymdownx.superfences.fence_div_format ''
-- pymdownx.tabbed
-
-extra_css:
-- css/termynal.css
-- css/custom.css
-extra_javascript:
-- https://unpkg.com/mermaid@8.4.6/dist/mermaid.min.js
-- js/termynal.js
-- js/custom.js
-
+    - media: "(prefers-color-scheme)"
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun-moon
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/moon
+        name: Switch to system preference
+  features:
+    - navigation.tabs
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - content.tabs.link
+    - search.highlight
 extra:
   generator: false
+extra_css: [assets/style.css]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: zensical.extensions.emoji.twemoji
+      emoji_generator: zensical.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
+nav:
+  - Home: index.md
+  - Getting Started:
+      - How it works: overview.md
+      - System requirements: requirements.md
+      - First request: quickstart.md
+  - Installation:
+      - Docker installation: install.md
+      - Resource settings: settings.md
+      - Environment variables: environment.md
+      - Manage the service: operations.md
+      - License renewal: license.md
+  - API Reference:
+      - Authentication: auth.md
+      - Verify liveness: verify.md
+      - Read the response: response.md
+      - Error codes: errors.md
+      - Health and readiness: health.md
+  - Usage Guide:
+      - Capture a selfie: capture.md
+      - Handle decisions: results.md
+      - Age and gender: attributes.md
+      - Code examples: examples.md
+  - Support:
+      - Troubleshooting: help.md
+      - Common questions: faq.md
