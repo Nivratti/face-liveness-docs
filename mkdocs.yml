@@ -1,6 +1,8 @@
 site_name: Face Liveness
 site_description: Install Face Liveness and verify a selfie with REST API 3.0.
 copyright: Face Liveness · Self-hosted REST API 3.0
+site_url: https://nivratti.github.io/face-liveness-docs/
+use_directory_urls: true
 strict: true
 theme:
   name: material
