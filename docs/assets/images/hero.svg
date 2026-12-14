@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" role="img">
+<defs>
+  <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6fb"/><stop offset="1" stop-color="#eef2fb"/></linearGradient>
+  <clipPath id="sc"><rect x="44" y="40" width="132" height="250" rx="16"/></clipPath>
+</defs>
+<rect x="32" y="20" width="156" height="290" rx="28" fill="#1e1b4b"/>
+<rect x="44" y="40" width="132" height="250" rx="16" fill="url(#scr)"/>
+<g clip-path="url(#sc)">
+  <rect x="44" y="226" width="132" height="64" fill="#d7def3"/>
+  <g transform="translate(110 150) scale(0.95)">
+    <path d="M-70 132C-70 82 -44 64 0 64S70 82 70 132Z" fill="#4f46e5"/>
+    <path d="M-16 64L0 82L16 64Z" fill="#4338ca"/>
+    <rect x="-11" y="26" width="22" height="42" rx="8" fill="#e2aa86"/><g transform="rotate(0.0 0 40)">
+    <ellipse cx="-30" cy="2" rx="6.00" ry="9" fill="#e2aa86"/>
+    <ellipse cx="30" cy="2" rx="6.00" ry="9" fill="#e2aa86"/>
+    <ellipse cx="0" cy="0" rx="30" ry="37" fill="#f2c6a6"/>
+    <path d="M-31 -4C-34 -40 -14 -47 0 -46C17 -47 35 -38 31 -4C27 -19 16.0 -27 0.0 -27C-14 -27 -26 -19 -31 -4Z" fill="#2f3452"/>
+    <path d="M-17.0 -12.0q6 -3.5 11 0M6.0 -12.0q6 -3.5 11 0" stroke="#2f3452" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <circle cx="-11.0" cy="-3.0" r="3.1" fill="#1e1b4b"/>
+    <circle cx="11.0" cy="-3.0" r="3.1" fill="#1e1b4b"/>
+    <path d="M0.0 2.0l-3.0 9h6" stroke="#e2aa86" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-8.0 19.0q8.0 6 16 0" stroke="#9f4b45" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></g>
+</g>
+<ellipse cx="110" cy="146" rx="48" ry="60" fill="none" stroke="#14b8a6" stroke-width="3"/>
+<g fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round">
+  <path d="M58 76V62a7 7 0 0 1 7-7h14"/><path d="M141 55h14a7 7 0 0 1 7 7v14"/>
+  <path d="M162 250v14a7 7 0 0 1-7 7h-14"/><path d="M79 271H65a7 7 0 0 1-7-7v-14"/>
+</g>
+<rect x="92" y="28" width="36" height="5" rx="2.5" fill="#312e81"/>
+<path d="M200 165H246" stroke="#14b8a6" stroke-width="4" stroke-dasharray="1 10" stroke-linecap="round"/>
+<path d="M240 156l10 9-10 9" fill="none" stroke="#14b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="262" y="78" width="150" height="134" rx="18" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+<g>
+  <rect x="280" y="98" width="114" height="24" rx="7" fill="#eef2ff"/>
+  <rect x="280" y="130" width="114" height="24" rx="7" fill="#eef2ff"/>
+  <rect x="280" y="162" width="114" height="24" rx="7" fill="#eef2ff"/>
+  <circle cx="294" cy="110" r="4.5" fill="#10b981"/><circle cx="294" cy="142" r="4.5" fill="#10b981"/><circle cx="294" cy="174" r="4.5" fill="#6366f1"/>
+  <rect x="306" y="107" width="56" height="6" rx="3" fill="#c7d2fe"/>
+  <rect x="306" y="139" width="44" height="6" rx="3" fill="#c7d2fe"/>
+  <rect x="306" y="171" width="64" height="6" rx="3" fill="#c7d2fe"/>
+</g>
+<path d="M337 220v20" stroke="#14b8a6" stroke-width="4" stroke-linecap="round"/>
+<path d="M329 234l8 8 8-8" fill="none" stroke="#14b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="250" width="122" height="46" rx="23" fill="#d1fae5" stroke="#10b981" stroke-width="2"/>
+<circle cx="300" cy="273" r="13" fill="#10b981"/>
+<path d="M293 273l5 5 9-10" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="280" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#065f46">Live</text>
+</svg>

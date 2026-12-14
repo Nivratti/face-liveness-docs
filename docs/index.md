@@ -1,147 +1,45 @@
-# Passive Face Liveness Verification Solution
-
-Welcome to the official page for our **Passive Face Liveness Verification Solution**! This solution leverages AI and computer vision techniques to ensure secure and frictionless identity verification.
-
-## Overview
-Passive face liveness verification determines whether a face presented to the camera is real (from a live person) or fake (such as a photo, video, or mask) without requiring any user action. This solution is ideal for seamless user onboarding, enhancing security, and reducing fraud in industries like banking, fintech, telecom, and e-commerce.
-
+---
+title: Face Liveness
+hide: [navigation, toc]
 ---
 
-## Key Features
-- **Non-Intrusive Verification**: Users don't need to perform any specific actions or gestures.
-- **AI-Powered Detection**: Utilizes deep learning models to detect spoofing attempts.
-- **Real-Time Processing**: Fast and efficient verification, suitable for high-traffic systems.
-- **Device Agnostic**: Compatible with smartphones, webcams, and other camera devices.
-- **High Accuracy**: Robust against various spoofing techniques like photos, videos, and 3D masks.
+<section class="fl-hero">
+<div class="fl-hero__text">
+<p class="fl-hero__eyebrow">Self-hosted · REST API 3.0</p>
+<h1>Face <span>Liveness</span></h1>
+<p class="fl-hero__lead">Check a single selfie for signs of a live person. The service runs on your own Linux host and returns a decision through a local REST API, without asking the person to blink or turn.</p>
+<div class="fl-actions">
+<a class="md-button md-button--primary" href="install/">Get started</a>
+<a class="md-button" href="verify/">Explore the API</a>
+</div>
+</div>
+<figure class="fl-hero__art"><img src="assets/images/hero.svg" alt="A selfie on a phone is sent to a self-hosted service, which returns a live result" width="440" height="330"></figure>
+</section>
 
----
+<ul class="fl-caps" aria-label="Capabilities">
+<li><strong><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg> Passive</strong>One selfie. No blink, turn or other challenge.</li>
+<li><strong><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01M6 18h.01"/></svg> Self-hosted</strong>Runs in Docker on a Linux host you control.</li>
+<li><strong><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg> REST API</strong>One multipart upload, one JSON response.</li>
+<li><strong><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20v2M12 2v2M17 20v2M17 2v2M2 12h2M2 17h2M2 7h2M20 12h2M20 17h2M20 7h2M7 20v2M7 2v2"/><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="8" height="8" x="8" y="8" rx="1"/></svg> CPU inference</strong>Runs on the host CPU. No GPU required.</li>
+<li><strong><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20h.01M8.5 16.429a5 5 0 0 1 7 0M5 12.859a10 10 0 0 1 5.17-2.69M19 12.859a10 10 0 0 0-2.007-1.523M2 8.82a15 15 0 0 1 4.177-2.643M22 8.82a15 15 0 0 0-11.288-3.764M2 2l20 20"/></svg> Offline</strong>Activate with a signed license file. No internet needed to run.</li>
+</ul>
 
-## Benefits
-- **Enhanced Security**: Prevents fraudulent access using spoofing techniques.
-- **User-Friendly**: Seamless verification process without interrupting user experience.
-- **Cost-Effective**: Reduces manual verification efforts and fraud-related losses.
-- **Scalable Solution**: Handles high volumes of verification requests.
+<h2 class="fl-section-title" id="how-verification-works">How verification works</h2>
 
----
+<ol class="fl-flow fl-flow--numbered">
+<li><strong>Capture</strong>Your app takes one selfie.</li>
+<li><strong>Your backend</strong>Adds the API key and forwards the image.</li>
+<li class="fl-flow__accent"><strong>Face Liveness</strong>Checks the image on your host.</li>
+<li><strong>Decision</strong><code>live</code>, <code>spoof</code> or an error with a recovery action.</li>
+</ol>
 
-## How It Works
-1. **Capture**: A face image is captured through the user's device.
-2. **Preprocessing**: The captured data is analyzed and preprocessed to ensure quality and compatibility.
-3. **AI Analysis**: Deep learning algorithms evaluate the input to detect signs of liveness or spoofing.
-4. **Result**: A liveness score is generated, indicating whether the face is genuine or fake.
+<h2 class="fl-section-title" id="start-here">Start here</h2>
 
----
-
-## Example Spoof Attacks
-
-### 1. Printed Photo Spoof
-<img src="images/samples/spoof/anti_print_flat_1.jpg" 
-    alt="Printed Photo Spoof" 
-    class="centered-spoof-image">
-
-### 2. Screen Replay Attack
-<img src="images/samples/spoof/anti_mobile_original-photo-3.webp" 
-    alt="Screen Replay Attack" 
-    class="centered-spoof-image">
-
-### 3. Printed Photo with Cut-Out Eyes, Nose & Mouth 
-<img src="images/samples/spoof/anti_print_cut_eye_nose_mouth_flat_2.jpg" 
-    alt="Mask with Cut-Out Eyes" 
-    class="centered-spoof-image">
-
-### 4. Tablet Replay Attack
-<img src="images/samples/spoof/anti_ipad_original-photo-2.jpg" 
-    alt="Tablet Replay Attack" 
-    class="centered-spoof-image">
-
----
-
-## Use Cases
-
-Face liveness verification has become a critical solution across industries to enhance security, 
-improve operational efficiency, and deliver seamless user experiences. By leveraging advanced 
-AI and biometric technologies, it ensures that the person behind an interaction is physically 
-present and not using fraudulent methods like photos, videos, or masks. Industries such as 
-*Banks*, Finetech, government, education, telecom, insurance, travel, hospitality, e-commerce, 
-and more benefit significantly from implementing liveness verification in their processes.
-
-Whether it's enabling secure digital onboarding, preventing identity fraud, authenticating remote users, 
-or streamlining customer interactions, liveness verification addresses modern challenges while building 
-trust and compliance. Below are detailed use cases tailored to specific industries to help businesses 
-understand how to integrate and benefit from this innovative technology.
-
-### 1) Financial Services(Banks, finetech):
-#### i) Digital Onboarding & KYC Compliance:
-Banks and fintech companies can use our liveness solution to authenticate customers during 
-account opening, ensuring only real users create accounts.
-
-*Example*: A banking app integrates our solution to match a selfie with an uploaded ID 
-document and verify that the person is physically present, reducing fake account creation by fraudsters.
-
-#### ii) Fraud Prevention in Transactions:
-Payment platforms and banks can implement our liveness solution to secure high-value 
-transactions by verifying that the account owner is authorizing the activity.
-
-*Example*: A digital wallet provider integrates liveness verification for transactions 
-over a certain limit, preventing unauthorized transfers from hacked accounts.
-
-#### iii) Loan Approvals
-Lenders can use our liveness solution to authenticate borrowers before loan disbursement, 
-minimizing fraud risks and identity theft.
-
----
-
-### 2) Government and Public Sector
-#### i) Border Control and Immigration:
-Immigration and customs departments can use our liveness solution to enhance security and streamline traveler verification.
-
-*Example*: Automated kiosks at international airports scan traveler's faces and perform liveness checks to confirm their identities before allowing entry, reducing delays and enhancing security.
-
-#### ii) Digital Identity Programs:
-Governments can use our liveness solution to enhance digital identity systems by ensuring that registered citizens or residents are real individuals and not fraudsters.
-
-#### iii) Social Welfare Distribution
-Government agencies can deploy our liveness solution to authenticate beneficiaries and prevent misuse of welfare schemes.
-
----
-
-### 3) Education Sector:
-#### i) Student Attendance Systems:
-*Schools* and *universities* can adopt our liveness solution to automate attendance tracking and ensure accuracy.
-
-#### ii) Remote Exam Proctoring:
-Educational institutions and e-learning platforms can use our liveness solution to verify students' identities during online exams, ensuring integrity and preventing cheating.
-
----
-
-### 4) Insurance:
-#### i) Policy Issuance and Fraud Prevention:
-Insurance companies can use our liveness solution to verify customers identities during policy issuance and prevent fraudulent applications.
-
-#### ii) Claim Processing and Beneficiary Verification:
-Insurers can adopt our liveness solution to authenticate claimants and beneficiaries before approving payouts, ensuring security and reducing fraud.
-
----
-
-### 5) Travel and Hospitality:
-#### i) Airport Security and Immigration:
-Airports and border control agencies can implement our liveness solution to enhance traveler authentication at security checkpoints and immigration.
-
-*Example*: Automated kiosks at airports use liveness verification to confirm travelers identities against their passports, reducing queues and improving security.
-
-#### ii) Secure and Contactless Check-Ins:
-Hotels and airlines can use our liveness solution to streamline check-ins, ensuring secure and contactless authentication for travelers.
-
-*Example*: A hotel allows guests to check in by scanning their faces with liveness detection, eliminating the need for physical documents or waiting at the reception desk.
-
----
-
-## Contact
-For inquiries or support, please contact us:
-
-- *Email*: [boyanenivratti@gmail.com](mailto:boyanenivratti@gmail.com)
-
----
-
-Thank you for exploring our Passive Face Liveness Verification Solution! Together, let's build a more secure and seamless digital world.
-
+<div class="fl-cards">
+<a class="fl-card" href="install/"><span class="fl-card__icon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01M6 18h.01"/></svg></span><span class="fl-card__title">Install with Docker</span><span class="fl-card__text">Prepare the host, activate the license and start the service.</span></a>
+<a class="fl-card" href="quickstart/"><span class="fl-card__icon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19h8M4 17l6-6-6-6"/></svg></span><span class="fl-card__title">Send a first request</span><span class="fl-card__text">Check readiness and verify a selfie with cURL.</span></a>
+<a class="fl-card" href="verify/"><span class="fl-card__icon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg></span><span class="fl-card__title">API reference</span><span class="fl-card__text">Request options, response fields and error codes.</span></a>
+<a class="fl-card" href="capture/"><span class="fl-card__icon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></svg></span><span class="fl-card__title">Capture guidance</span><span class="fl-card__text">Framing and head pose that avoid retakes.</span></a>
+<a class="fl-card" href="examples/"><span class="fl-card__icon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg></span><span class="fl-card__title">Code examples</span><span class="fl-card__text">Python, JavaScript, Java, C# and PHP clients.</span></a>
+<a class="fl-card" href="help/"><span class="fl-card__icon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24M14.83 9.17l4.24-4.24M14.83 14.83l4.24 4.24M9.17 14.83l-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg></span><span class="fl-card__title">Troubleshooting</span><span class="fl-card__text">Symptoms, causes and recovery steps.</span></a>
+</div>
