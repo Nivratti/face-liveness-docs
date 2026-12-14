@@ -1,5 +1,7 @@
 # Face Liveness documentation
 
+**Public documentation:** [https://nivratti.github.io/face-liveness-docs/](https://nivratti.github.io/face-liveness-docs/)
+
 Use Python 3.12 from the project root.
 
 ```sh
