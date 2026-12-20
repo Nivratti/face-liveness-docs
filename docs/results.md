@@ -24,7 +24,7 @@ A label describes the service's assessment of the image. It does not identify th
 <div class="fl-outcomes">
 <div class="fl-outcome fl-outcome--live"><div class="fl-outcome__title"><span class="fl-dot fl-dot--ok"></span>Live</div><span class="fl-outcome__meta">HTTP 200 · success: true · label: live</span><p>Continue with your identity checks.</p></div>
 <div class="fl-outcome fl-outcome--spoof"><div class="fl-outcome__title"><span class="fl-dot fl-dot--bad"></span>Spoof</div><span class="fl-outcome__meta">HTTP 200 · success: true · label: spoof</span><p>Stop the flow or route it for review.</p></div>
-<div class="fl-outcome fl-outcome--error"><div class="fl-outcome__title"><span class="fl-dot fl-dot--warn"></span>Unsuccessful</div><span class="fl-outcome__meta">HTTP 4xx or 5xx · success: false</span><p>No decision. Retake the selfie for capture problems; otherwise follow the <a href="../errors/">error code</a>.</p></div>
+<div class="fl-outcome fl-outcome--error"><div class="fl-outcome__title"><span class="fl-dot fl-dot--warn"></span>Unsuccessful</div><span class="fl-outcome__meta">HTTP 4xx or 5xx · success: false</span><p>No decision. Retake the selfie for capture problems; otherwise follow the <a href="errors.md">error code</a>.</p></div>
 </div>
 
 ## Rules for your integration
